@@ -36,13 +36,11 @@
   <img src="https://skillicons.dev/icons?i=windows" height="45" />
 </p>
 
-### ⭐ GitHub Stats (simplified)
+### ⭐ GitHub Stats
 <p>
   <img src="https://img.shields.io/github/followers/gibosio?label=Followers&style=social" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/gibosio?style=social" alt="GitHub Stars" />
 </p>
-
-### 🏆 GitHub Profile Trophy
 <p>
   <img src="https://github-profile-trophy.vercel.app/?username=gibosio&theme=radical&no-frame=true" alt="GitHub Trophy" />
 </p>
